@@ -59,6 +59,20 @@ nav ul li a:hover {
     color: #007bff;
 }
 
+/* Language switcher (small addition) */
+.language-switcher {
+    margin-left: 20px;
+}
+.language-switcher select {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+    font-size: 16px;
+    background: #fff;
+    cursor: pointer;
+    font-weight: 600;
+}
+
 /* Home Section */
 .home {
     height: 50vh;
@@ -329,6 +343,7 @@ footer p {
         margin-bottom: 20px;
     }
 }
+
 /* GitHub Section */
 .github {
     padding: 50px 20px;
