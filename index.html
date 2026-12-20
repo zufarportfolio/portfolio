@@ -1,140 +1,169 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title id="page-title">My Portfolio</title>
-    <link rel="icon" href="favicon.ico" type="image/x-icon" />
-    <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Zufarjon Xojiakbarov — student and aspiring Java backend developer from Uzbekistan.">
+  <title>Zufarjon Xojiakbarov | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="favicon.png">
 </head>
-
 <body>
-    <!-- Navigation Bar -->
-    <nav>
-        <div class="nav-container">
-            <a href="#home" class="logo" data-lang="nav_logo">My Portfolio</a>
-            <ul>
-                <li><a href="#home" data-lang="nav_home">Home</a></li>
-                <li><a href="#about" data-lang="nav_about">About Me</a></li>
-                <li><a href="#skills" data-lang="nav_skills">Skills</a></li>
-                <li><a href="#projects" data-lang="nav_projects">Projects</a></li>
-                <li><a href="#contact" data-lang="nav_contact">Contact</a></li>
-                <li><a href="#certificates" data-lang="nav_certificates">Certificates</a></li>
-                <li><a href="#github" data-lang="nav_github">GitHub</a></li>
-            </ul>
-
-            <!-- Language Switcher (visible, top-right) -->
-            <div class="language-switcher">
-                <select id="lang-select" aria-label="Select language">
-                    <option value="en">EN</option>
-                    <option value="uz">UZ</option>
-                    <option value="ru">RU</option>
-                </select>
-            </div>
-        </div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">zufar<span>.</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about" data-lang="nav_about">About</a>
+        <a href="#skills" data-lang="nav_skills">Skills</a>
+        <a href="#projects" data-lang="nav_projects">Projects</a>
+        <a href="#certificates" data-lang="nav_certificates">Achievements</a>
+        <a href="#contact" data-lang="nav_contact">Contact</a>
+      </div>
+      <label class="language-label">
+        <span class="sr-only">Select language</span>
+        <select id="lang-select" aria-label="Select language">
+          <option value="en">EN</option>
+          <option value="uz">UZ</option>
+          <option value="ru">RU</option>
+        </select>
+      </label>
     </nav>
+  </header>
 
-    <!-- Home Section -->
-    <section id="home" class="home">
-        <div class="hero-text">
-            <h1 data-lang="home_title">Hi, I'm Zufarjon Xojiakbarov</h1>
-            <p data-lang="home_desc">Web Game Developer | Programmer | Creator</p>
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-content">
+        <p class="eyebrow" data-lang="hero_eyebrow">STUDENT · DEVELOPER · BUILDER</p>
+        <h1 data-lang="home_title">Hi, I'm <span>Zufarjon</span>.</h1>
+        <p class="hero-lead" data-lang="home_desc">I build practical software and I'm focused on becoming a Java backend developer.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects" data-lang="hero_projects">Explore my work</a>
+          <a class="button button-secondary" href="#contact" data-lang="hero_contact">Get in touch</a>
         </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-        <h2 data-lang="about_title">About Me</h2>
-        <p data-lang="about_text">
-            I am a passionate web game developer as well as a programmer with experience in front-end and back-end technologies.
-            I love building responsive and interactive websites, games, and telegram bots that create great user experiences.
-        </p>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <h2 data-lang="skills_title">Skills</h2>
-        <div class="skills-container">
-            <div class="skill-card">
-                <h3>PYTHON</h3>
-                <p data-lang="skill_python">Experienced in creating bots, Django web-sites.</p>
-            </div>
-            <div class="skill-card">
-                <h3>WEB GAME DEVELOPING</h3>
-                <p data-lang="skill_game">Proficient in creating visually appealing games with deep logic that can be played from the browser.</p>
-            </div>
-            <div class="skill-card">
-                <h3>FLUTTER</h3>
-                <p data-lang="skill_flutter">Skilled in creating interactive and dynamic apps.</p>
-            </div>
-            <div class="skill-card">
-                <h3>React</h3>
-                <p data-lang="skill_react">Developed single-page applications with React for fast and dynamic interfaces.</p>
-            </div>
+        <div class="hero-meta">
+          <span><i class="status-dot"></i><span data-lang="hero_location">Based in Uzbekistan</span></span>
+          <a href="https://github.com/Zufarjon2011" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
         </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <h2 data-lang="projects_title">My Projects</h2>
-        <div class="projects-container">
-            <div class="project-card">
-                <h3>Gold Gaming Bot</h3>
-                <p data-lang="project_1">Telegram bot that includes several web games.</p>
-                <a href="https://t.me/ggaming_bbot" class="projects-btn" data-lang="project_btn">See My Project</a>
-            </div>
-            <div class="project-card">
-                <h3>Vibrant EC</h3>
-                <p data-lang="project_2">Interactive Telegram bot created for an educational center, with a profile system, Admin Panel, and deep logic.</p>
-                <a href="https://t.me/UzVibrant_bot" class="projects-btn" data-lang="project_btn">See My Project</a>
-            </div>
+      </div>
+      <aside class="hero-card" aria-label="Developer focus">
+        <div class="terminal-top"><span></span><span></span><span></span><small>developer.java</small></div>
+        <div class="terminal-code">
+          <p><span class="code-muted">01</span> <span class="code-purple">public class</span> <span class="code-green">Developer</span> {</p>
+          <p><span class="code-muted">02</span> &nbsp; String focus = <span class="code-yellow">"Backend"</span>;</p>
+          <p><span class="code-muted">03</span> &nbsp; String language = <span class="code-yellow">"Java"</span>;</p>
+          <p><span class="code-muted">04</span> &nbsp; boolean learning = <span class="code-purple">true</span>;</p>
+          <p><span class="code-muted">05</span> }</p>
+          <div class="terminal-caption" data-lang="terminal_caption">Always learning. Always building.</div>
         </div>
+      </aside>
     </section>
 
-    <!-- Certificates Section -->
-    <section id="certificates" class="certificates">
-        <h2 data-lang="certificates_title">Certificates & Olympiads</h2>
-        <div class="certificates-container">
-            <div class="certificate-card">
-                <h3 data-lang="cert_1_title">B2 Certificate From CEFR(MULTILEVEL)</h3>
-                <p data-lang="cert_1_text">B2 Level Of english From CEFR, 59 Points From 75</p>
-            </div>
-            <div class="certificate-card">
-                <h3 data-lang="cert_2_title">Certificate From Micros Edu-Center</h3>
-                <p data-lang="cert_2_text">Succcessfully achieved the Certificate about MS OFFICE 2019</p>
-            </div>
-            <div class="certificate-card">
-                <h3 data-lang="cert_3_title">English Olympiad</h3>
-                <p data-lang="cert_3_text">In a 5 people Team Group, Got 3rd place and Prize of 2.500.000 uzs</p>
-            </div>
-            <div class="certificate-card">
-                <h3 data-lang="cert_4_title">PEP-8 Python Programming Language Testing</h3>
-                <p data-lang="cert_4_text">Successfully acheved PEP-8 Certificate on a level "SENIOR"</p>
-            </div>
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <p class="eyebrow" data-lang="about_eyebrow">A LITTLE ABOUT ME</p>
+        <h2 data-lang="about_title">Curious by nature. <span>Builder by choice.</span></h2>
+      </div>
+      <div class="about-grid">
+        <p class="about-copy" data-lang="about_text">I'm a student from Uzbekistan interested in software engineering, backend systems and technology-driven businesses. I enjoy turning ideas into working projects, learning how things work behind the scenes, and improving through practice.</p>
+        <div class="about-facts">
+          <div><strong>7.0</strong><span data-lang="fact_ielts">IELTS overall</span></div>
+          <div><strong>Java</strong><span data-lang="fact_focus">Main programming focus</span></div>
+          <div><strong>3</strong><span data-lang="fact_languages">Languages on this website</span></div>
         </div>
+      </div>
     </section>
 
-    <!-- GitHub Section -->
-    <section id="github" class="github">
-        <h2 data-lang="github_title">My GitHub</h2>
-        <p data-lang="github_text">Check out my repositories and open-source projects on GitHub.</p>
-        <a href="https://github.com/Zufarjon2011" class="github-btn" data-lang="github_btn">Visit My GitHub</a>
+    <section class="section section-soft" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow" data-lang="skills_eyebrow">WHAT I'M WORKING WITH</p>
+          <h2 data-lang="skills_title">Skills & learning</h2>
+          <p class="section-subtitle" data-lang="skills_subtitle">A realistic snapshot of my current toolkit and learning path.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="info-card"><div class="card-icon">☕</div><h3>Java</h3><p data-lang="skill_java">My primary language. Practising OOP, collections, file handling and application logic.</p><span class="tag tag-current" data-lang="tag_focus">Main focus</span></article>
+          <article class="info-card"><div class="card-icon">⌘</div><h3>Python</h3><p data-lang="skill_python">Used for Telegram bots, scripting and learning programming fundamentals.</p><span class="tag" data-lang="tag_skill">Working knowledge</span></article>
+          <article class="info-card"><div class="card-icon">▤</div><h3>SQL</h3><p data-lang="skill_sql">Learning relational databases, queries, joins and data modelling.</p><span class="tag tag-learning" data-lang="tag_learning">Learning</span></article>
+          <article class="info-card"><div class="card-icon">⌘</div><h3>Spring Boot</h3><p data-lang="skill_spring">Next step in my Java backend development path.</p><span class="tag tag-learning" data-lang="tag_learning">Learning</span></article>
+          <article class="info-card"><div class="card-icon">⌁</div><h3>HTML & CSS</h3><p data-lang="skill_web">Building and styling responsive web pages.</p><span class="tag" data-lang="tag_skill">Working knowledge</span></article>
+          <article class="info-card"><div class="card-icon">⑂</div><h3>Git & GitHub</h3><p data-lang="skill_git">Version control and publishing personal projects.</p><span class="tag" data-lang="tag_skill">Working knowledge</span></article>
+        </div>
+      </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <h2 data-lang="contact_title">Contact Me</h2>
-        <p data-lang="contact_text">If you'd like to get in touch, feel free to reach out!</p>
-        <a href="https://t.me/zufar_BRO" class="contact-btn" data-lang="contact_btn">Contact Me</a>
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow" data-lang="projects_eyebrow">SELECTED WORK</p>
+        <h2 data-lang="projects_title">Projects</h2>
+        <p class="section-subtitle" data-lang="projects_subtitle">Small steps, real projects, continuous improvement.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-top"><span class="project-type">JAVA · CONSOLE</span><span class="project-number">01</span></div>
+          <h3>Java Bank</h3>
+          <p data-lang="project_bank">A console-based banking project with registration, login, deposits, withdrawals, transfers and transaction history.</p>
+          <div class="project-tags"><span>Java</span><span>OOP</span><span>File I/O</span></div>
+          <a href="https://github.com/Zufarjon2011/MiniBank-PP-" target="_blank" rel="noopener noreferrer" class="text-link" data-lang="project_github">Find it on GitHub ↗</a>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-type">TELEGRAM BOT</span><span class="project-number">02</span></div>
+          <h3>Vibrant EC</h3>
+          <p data-lang="project_vibrant">A Telegram bot for an educational centre to manage student profiles, groups, teachers and payment status.</p>
+          <div class="project-tags"><span>Python</span><span>Telegram</span></div>
+          <a href="https://t.me/offical_tester_bbot" target="_blank" rel="noopener noreferrer" class="text-link" data-lang="project_open">Open bot ↗</a>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-type">TELEGRAM BOT</span><span class="project-number">03</span></div>
+          <h3>GGaming Bot</h3>
+          <p data-lang="project_gaming">A Telegram bot project featuring browser-based games and interactive experiences.</p>
+          <div class="project-tags"><span>Python</span><span>Telegram</span></div>
+          <a href="https://t.me/ggaming_bbot" target="_blank" rel="noopener noreferrer" class="text-link" data-lang="project_open">Open bot ↗</a>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-type">EDUCATION</span><span class="project-number">04</span></div>
+          <h3>Prep2Lyceums</h3>
+          <p data-lang="project_prep">A Telegram bot created to support students preparing for academic lyceum entrance exams.</p>
+          <div class="project-tags"><span>Python</span><span>Telegram</span></div>
+          <a href="https://t.me/Prep2lyceums_bot" target="_blank" rel="noopener noreferrer" class="text-link" data-lang="project_open">Open bot ↗</a>
+        </article>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer>
-        <p data-lang="footer_text">&copy; 2025 My Portfolio | Designed by Zufarjon Xojiakbarov</p>
-    </footer>
+    <section class="section section-soft" id="certificates">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow" data-lang="achievements_eyebrow">MILESTONES</p>
+          <h2 data-lang="certificates_title">Certificates & achievements</h2>
+        </div>
+        <div class="achievement-list">
+          <article><span class="achievement-mark">01</span><div><h3 data-lang="cert_ielts">IELTS — Overall 7.0</h3><p data-lang="cert_ielts_desc">English language proficiency.</p></div></article>
+          <article><span class="achievement-mark">02</span><div><h3 data-lang="cert_cefr">CEFR Multilevel — B2</h3><p data-lang="cert_cefr_desc">59 out of 75 points.</p></div></article>
+          <article><span class="achievement-mark">03</span><div><h3 data-lang="cert_office">MS Office 2019</h3><p data-lang="cert_office_desc">Certificate from Micros Edu-Center.</p></div></article>
+          <article><span class="achievement-mark">04</span><div><h3 data-lang="cert_olympiad">English Olympiad — 3rd place</h3><p data-lang="cert_olympiad_desc">Team competition; reported prize: 2,500,000 UZS.</p></div></article>
+        </div>
+      </div>
+    </section>
 
-    <script src="script.js"></script>
+    <section class="section container contact-section" id="contact">
+      <p class="eyebrow" data-lang="contact_eyebrow">LET'S CONNECT</p>
+      <h2 data-lang="contact_title">Have a project or an idea?</h2>
+      <p class="section-subtitle" data-lang="contact_text">I'm open to learning, collaboration and interesting conversations.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="https://t.me/zufar_BRO" target="_blank" rel="noopener noreferrer" data-lang="contact_telegram">Message me on Telegram ↗</a>
+        <a class="button button-secondary" href="https://github.com/Zufarjon2011" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home">zufar<span>.</span></a>
+      <p data-lang="footer_text">© 2026 Zufarjon Xojiakbarov. Built with curiosity and code.</p>
+      <a href="https://github.com/Zufarjon2011" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
 </body>
-
 </html>
